@@ -13,7 +13,7 @@
 
 ![](https://www.3printr.com/file/2016/02/xyzprinting_food_3d_printer1.jpg)
 
-2. Food Printer: 3D printers can print jewelry, organ parts and now food. The printer can print one cookable object at a time, allowing you to eventually bake a batch of confections. with the 3D food printer, you'll surprise your family and guests with the 
+2. Food Printer: 3D printers can print jewelry, organ parts and now food. The printer can print one cookable object at a time, allowing you to eventually bake a batch of confections.
 
 ***
 ![](http://s.shld.net/is/image/Sears/spin_prod_662169701)
