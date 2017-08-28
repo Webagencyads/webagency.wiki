@@ -8,7 +8,7 @@
 
 ![](http://monchitime.com/www/wp-content/uploads/2014/01/dacor-discovery-iq-48-inch-dual-fuel-range.jpg)
 
-####1. Dual-Fuel Range: Two electric stoves are better than one. What’s better than that? An integrated Android tablet/control panel along with an app that lets users control it from anywhere with an Internet connection.
+1. Dual-Fuel Range: Two electric stoves are better than one. What’s better than that? An integrated Android tablet/control panel along with an app that lets users control it from anywhere with an Internet connection.
 ***
 
 ![](https://www.3printr.com/file/2016/02/xyzprinting_food_3d_printer1.jpg)
