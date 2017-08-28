@@ -3,6 +3,7 @@
 While we haven’t achieved The Jetsons-esque hovercrafts and robot maids yet, the home of the future is definitely here today. Not only is technology influencing what we make, it’s also influencing how and where we do it. New advances in technology are impacting our creative lives at home. Since the kitchen is the heart of the home, we searched high and low to find 2015’s coolest [kitchen appliances](http://brandedkitchen.com/) for you, the modern homemaker.
 
 
+***
 
 
 ![](http://monchitime.com/www/wp-content/uploads/2014/01/dacor-discovery-iq-48-inch-dual-fuel-range.jpg)
