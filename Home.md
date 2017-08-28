@@ -3,9 +3,13 @@
 While we haven’t achieved The Jetsons-esque hovercrafts and robot maids yet, the home of the future is definitely here today. Not only is technology influencing what we make, it’s also influencing how and where we do it. New advances in technology are impacting our creative lives at home. Since the kitchen is the heart of the home, we searched high and low to find 2015’s coolest [kitchen appliances](http://brandedkitchen.com/) for you, the modern homemaker.
 
 
+
+
 ![](http://monchitime.com/www/wp-content/uploads/2014/01/dacor-discovery-iq-48-inch-dual-fuel-range.jpg)
 
-### 1. Dual-Fuel Range: Two electric stoves are better than one. What’s better than that? An integrated Android tablet/control panel along with an app that lets users control it from anywhere with an Internet connection.
+1. Dual-Fuel Range: Two electric stoves are better than one. What’s better than that? An integrated Android tablet/control panel along with an app that lets users control it from anywhere with an Internet connection.
+
+
 
 
 ![](https://www.3printr.com/file/2016/02/xyzprinting_food_3d_printer1.jpg)
@@ -13,7 +17,7 @@ While we haven’t achieved The Jetsons-esque hovercrafts and robot maids yet, t
 2. Food Printer: 3D printers can print jewelry, organ parts and now food. The printer can print one cookable object at a time, allowing you to eventually bake a batch of confections. with the 3D food printer, you'll surprise your family and guests with the 
 
 
-![](http://amrs-group.com/wp-content/uploads/2017/05/portable-induction-cooktops-reviews-induction-ranges-three-burner-gas-cooktops-300x250.jpg)
+![](http://s.shld.net/is/image/Sears/spin_prod_662169701)
 
 3. Slide-In Induction Chef Collection Range + Flex-Duo Oven: This oven is great for chefs of any level. For newbie chefs, the cooktop projects virtual LED flames onto your pot, so you’ll always know when a burner is on. For the pros, the “Flex-Duo Oven” means you can cook two separate dishes at completely different temperatures.
 
